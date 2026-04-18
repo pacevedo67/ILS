@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - Integrity Legal Services LLC</title>
+  <meta name="description" content="Meet Gabriela Illa Acevedo, founder and managing attorney of Integrity Legal Services LLC.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <a href="index.html" class="header__logo">Integrity Legal Services LLC</a>
+    <button class="menu-toggle" aria-label="Toggle menu" onclick="document.querySelector('.header__nav').classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="header__nav">
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About</a>
+      <a href="appointments.html" class="btn-nav">Book Now</a>
+    </nav>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="section page-hero">
+    <div class="container">
+      <h1 class="page-hero__title">Who We Are</h1>
+      <p class="page-hero__subtitle">Dedicated legal counsel rooted in healthcare expertise and a commitment to integrity.</p>
+    </div>
+  </section>
+
+  <!-- Bio Section -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="bio-section">
+        <div class="bio-section__image">
+          <img src="https://images.squarespace-cdn.com/content/v1/69d156f01f29624636ae13b3/020b5398-4c35-477b-93fd-e1da12fbc7f2/G.+Illa_Headshot.png" alt="Gabriela Illa Acevedo">
+        </div>
+        <div class="bio-section__content">
+          <h2 class="bio-section__name">Gabriela Illa Acevedo</h2>
+          <p class="bio-section__role">Founder &amp; Managing Attorney</p>
+          <div class="bio-section__text">
+            <p>Gabriela Illa Acevedo is the founder and managing attorney of Integrity Legal Services, LLC. She began working in healthcare in 2012 with the implementation of the Affordable Care Act, and her health law practice focuses on health entity formation and wind downs, state and federal regulatory compliance (including Anti-Kickback Statute, Stark Law, and HIPAA), commercial contracting, and data privacy.</p>
+            <p>Gabriela earned a bachelor's degree in public health from the University of Illinois at Chicago and a juris doctorate degree with a concentration in health law from DePaul University College of Law.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="section section--light contact-section">
+    <div class="container">
+      <h2 class="section-title">Contact Us</h2>
+      <p class="section-text">Interested in working together? Fill out some info and we will be in touch shortly. We can't wait to hear from you!</p>
+      <form class="contact-form" onsubmit="handleSubmit(event)">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required placeholder="Your full name">
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required placeholder="your@email.com">
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required placeholder="How can we help you?"></textarea>
+        </div>
+        <button type="submit" class="form-submit">Submit</button>
+        <p id="form-success" style="display:none; margin-top: 20px; color: #2c2c2c; font-weight: 600;">Thank you! We'll be in touch shortly.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div>
+        <div class="footer__brand">Integrity Legal Services LLC</div>
+        <p class="footer__tagline">Trusted legal counsel for Illinois healthcare practitioners.</p>
+      </div>
+      <div class="footer__links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="appointments.html">Book Now</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      &copy; 2026 Integrity Legal Services LLC. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    function handleSubmit(e) {
+      e.preventDefault();
+      document.getElementById('form-success').style.display = 'block';
+      e.target.reset();
+    }
+  </script>
+
+</body>
+</html>
